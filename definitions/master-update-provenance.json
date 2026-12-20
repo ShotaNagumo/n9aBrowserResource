@@ -5161,6 +5161,258 @@
         "reviewedAt": "2026-10-21"
       },
       "appliedAt": "2026-10-21T11:52:49+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 1172,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E5%B7%A5%E5%BB%A0%E4%BB%BB%E5%8B%99",
+        "sha256": "33daf9beacd1e19c8b7e8efafbf484d1e4795c51bb63b9bfc111f25fb245929c",
+        "fetchedAt": "2026-12-20T16:37:55+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 F1",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 381,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 Cw1",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 386,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 Cw2",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 866,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 B1",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 369,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 Cw3",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 867,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 B2",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 1110,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 F1",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 868,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 B3",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 1144,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A2",
+        "sha256": "84e811278b1e748b0d5f17400a8b8aad2a0342bd2c8a52610024c761d6cd3565",
+        "fetchedAt": "2026-12-20T16:38:05+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2611 F2",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 962,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%96%B0%E7%9D%80%E4%BB%BB%E5%8B%99",
+        "sha256": "71f4e2dffabb1b64d2c5855d36c7abecc3b80c159fe565b27680679e5b287040",
+        "fetchedAt": "2026-12-20T16:38:00+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2612 B1",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 963,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%96%B0%E7%9D%80%E4%BB%BB%E5%8B%99",
+        "sha256": "71f4e2dffabb1b64d2c5855d36c7abecc3b80c159fe565b27680679e5b287040",
+        "fetchedAt": "2026-12-20T16:38:00+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2612 B2",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 1054,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%96%B0%E7%9D%80%E4%BB%BB%E5%8B%99",
+        "sha256": "71f4e2dffabb1b64d2c5855d36c7abecc3b80c159fe565b27680679e5b287040",
+        "fetchedAt": "2026-12-20T16:38:00+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "B219",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 964,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%96%B0%E7%9D%80%E4%BB%BB%E5%8B%99",
+        "sha256": "71f4e2dffabb1b64d2c5855d36c7abecc3b80c159fe565b27680679e5b287040",
+        "fetchedAt": "2026-12-20T16:38:00+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2612 B3",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
+    },
+    {
+      "kind": "quest",
+      "id": 965,
+      "source": {
+        "url": "https://wikiwiki.jp/kancolle/%E4%BB%BB%E5%8B%99/%E6%96%B0%E7%9D%80%E4%BB%BB%E5%8B%99",
+        "sha256": "71f4e2dffabb1b64d2c5855d36c7abecc3b80c159fe565b27680679e5b287040",
+        "fetchedAt": "2026-12-20T16:38:00+00:00",
+        "imported": false,
+        "reviewedAt": "2026-12-21",
+        "wikiId": "2612 B4",
+        "upstreamRepository": "ElectronicObserverEN/Data",
+        "upstreamRevision": "f1c95350c130524ff557969d784a6bc4ab01b849",
+        "upstreamFile": "Data/Quests.json",
+        "upstreamSha256": "a40af557f5988c93458cdc160ac46715a2ee9ce3fca856b7bc69bbfb814e9ca6",
+        "verification": "Wikiの条件・公開内部ID・固定版V2定義を照合。Xmas/時津風は英語Wikiと攻略情報も照合。"
+      },
+      "appliedAt": "2026-12-20T16:42:38+00:00"
     }
   ]
 }
