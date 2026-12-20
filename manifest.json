@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": "2026.11.20.1",
+  "revision": "2026.12.21.1",
   "minAppVersion": 195,
   "packages": [
     {
       "name": "master",
-      "url": "https://github.com/ShotaNagumo/n9aBrowserResource/releases/download/resources-2026.11.20.1/master.zip",
-      "size": 192346,
-      "sha256": "c4d88ded265e58ccd6bedabad7d7f1ec21b06d8f425e23792f640d276bf27ffd",
+      "url": "https://github.com/ShotaNagumo/n9aBrowserResource/releases/download/resources-2026.12.21.1/master.zip",
+      "size": 196209,
+      "sha256": "97c8c84fab68bac21a332e38ad79242cd341ed2200c745154f80892e95b1075a",
       "files": {
         "data/combat-reference.json": {
           "size": 64562,
@@ -42,8 +42,8 @@
           "sha256": "2e566ef6eaf30b3754e610509851c218c7558ccfe999ec1c4ec6c936ba24219d"
         },
         "data/quest-catalog.json": {
-          "size": 1180030,
-          "sha256": "77f9ac20e353dacbdb823dc8234684731c9663339a08de7d42c7aa04109bc932"
+          "size": 1212117,
+          "sha256": "0d164d26bc1176d2cb69f30f37e3a3833b26bd3fd25f66a67696c32eb9286533"
         },
         "data/recurring-quests.json": {
           "size": 69808,
