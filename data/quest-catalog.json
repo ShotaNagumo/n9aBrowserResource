@@ -34615,6 +34615,1038 @@
         "96": 2,
         "3": 30
       }
+    },
+    "1172": {
+      "name": "【雷装強化工廠任務】夜戦突撃装備の強化【I】",
+      "description": "旗艦第一及び第二装備スロに「61cm五連装(酸素)魚雷(★不問)」、同第三スロに「61cm四連装(酸素)魚雷\n(★max)」装備して「61cm四連装魚雷」x10を廃棄。開発資材x60、新型兵装資材x2、工廠資源x2を準備！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "秘書艦の第1・第2スロットに61cm五連装(酸素)魚雷（改修値不問）、第3スロットに61cm四連装(酸素)魚雷★MAXを装備。61cm四連装魚雷を10個廃棄し、開発資材60・新型兵装資材2・工廠資源2を準備。装備・準備条件を含むためゲームの達成状態で確定。"
+    },
+    "381": {
+      "name": "【期間限定任務】秋月型演習任務2026",
+      "description": "【期間限定演習】秋月型または「秋雲」「秋霜」「秋津洲」の計3隻以上を含む演習艦隊を編成。\n同艦隊で本日中に演習【A判定】勝利3回以上を達成せよ！秋月型駆逐艦他、この秋も、演習始めっ！",
+      "period": 2,
+      "tasks": [
+        {
+          "kind": "practice",
+          "rank": "A",
+          "target": 3
+        }
+      ],
+      "conditionsText": "秋月型・秋雲・秋霜・秋津洲を合計3隻以上編成。本日中に演習でA勝利以上を3回。週次任務だが演習回数は日をまたいで合算しない。",
+      "formation": {
+        "op": "count",
+        "min": 3,
+        "selector": {
+          "op": "any",
+          "conditions": [
+            {
+              "op": "class",
+              "values": [
+                54
+              ]
+            },
+            {
+              "op": "ship",
+              "id": 625,
+              "remodel": "family"
+            },
+            {
+              "op": "ship",
+              "id": 132,
+              "remodel": "family"
+            },
+            {
+              "op": "ship",
+              "id": 445,
+              "remodel": "family"
+            }
+          ]
+        }
+      },
+      "counterPeriod": 1
+    },
+    "386": {
+      "name": "【期間限定任務】秋刀魚祭り準備演習！",
+      "description": "指定艦（しまね丸・熊野丸・山汐丸・Béarn・狭霧・天霧・村雨・夕立改二以降・敷波・大潮・曙）から旗艦を含む4隻以上を編成し、本日中に演習でS勝利3回。",
+      "period": 2,
+      "tasks": [
+        {
+          "kind": "practice",
+          "rank": "S",
+          "target": 3
+        }
+      ],
+      "conditionsText": "しまね丸・熊野丸・山汐丸・Béarn・狭霧・天霧・村雨・夕立改二以降・敷波・大潮・曙から4隻以上（旗艦を含む）を編成。本日中に演習でS勝利を3回。11月24日更新後の対象艦を使用。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 4,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 15,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 479,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 44,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 96,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 943,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 900,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1003,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1055,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 480,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 144,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 14,
+                  "remodel": "family"
+                }
+              ]
+            }
+          },
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              1
+            ],
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 15,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 479,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 44,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 96,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 943,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 900,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1003,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1055,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 480,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 144,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 14,
+                  "remodel": "family"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "counterPeriod": 1
+    },
+    "866": {
+      "name": "秋刀魚漁：鎮守府秋刀魚祭り、二航戦出ます！",
+      "description": "【秋刀魚漁】よしっ！我、これより秋刀魚漁の指揮を執る！駆逐艦たち、探照灯や熟練見張員の準備はいい？\nじゃ、いきますか！二航戦、抜錨！短期間で、新鮮な「秋刀魚」を8尾獲得する！楽勝よ！多聞丸、見ててっ！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "秋刀魚を8尾所持して受諾。達成時に秋刀魚は消費しない。所持条件はゲームの達成状態で確定。"
+    },
+    "369": {
+      "name": "【鎮守府秋刀魚祭り】秋刀魚塩焼き演習！",
+      "description": "第七駆逐隊と「夕立改二」「時雨改二/改三」「秋月」「初月」「敷波」「磯風」「祥鳳」「大泊」「平安丸」\n「Béarn」「Vautour」「Mogador」の4隻以上を含む艦隊で、本日中に演習【A判定】以上を4回達成せよ！",
+      "period": 2,
+      "tasks": [
+        {
+          "kind": "practice",
+          "rank": "A",
+          "target": 4
+        }
+      ],
+      "conditionsText": "朧・曙・漣・潮・夕立改二以降・時雨改二以降・秋月・初月・敷波・磯風・祥鳳・大泊・平安丸・Béarn・Vautour・Mogadorから4隻以上。本日中に演習でA勝利以上を4回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 4,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 93,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 15,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 94,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 16,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 144,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 145,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 421,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 423,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 14,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 167,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 74,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 995,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 944,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1055,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1053,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 962,
+                  "remodel": "family"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "counterPeriod": 1
+    },
+    "867": {
+      "name": "秋刀魚漁：こんな量じゃ、多聞丸に怒られちゃうなぁ！",
+      "description": "【秋刀魚漁】え？こんな水揚げじゃ、美味いけど量が足りないって多聞丸に怒られちゃうなあ！仕方ない……\nまだまだいくから！新鮮「秋刀魚」を16尾獲得します！飛龍、海に在り！駆逐艦たちも頑張って！やるぞぉ！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "秋刀魚を16尾所持して受諾。達成時に秋刀魚は消費しない。所持条件はゲームの達成状態で確定。"
+    },
+    "1110": {
+      "name": "秋刀魚祭り【拡張任務】新秋刀魚を美味しく料理！",
+      "description": "旗艦「野埼(南海)」またはケッコン済の「長波」を配備。「戦闘糧食」(★+4以上)を第1スロに装備。\n「熟練見張員」x4廃棄。水揚げ「秋刀魚」8尾、高速建造材x8、開発資材x32を準備せよ！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "秘書艦を野埼（南海を含む）またはケッコン済みの長波とし、第1スロットに戦闘糧食★4以上を装備。高速建造材8・開発資材32・秋刀魚8尾を準備し、熟練見張員を4個廃棄。装備・準備条件を含むためゲームの達成状態で確定。"
+    },
+    "868": {
+      "name": "秋刀魚漁：どんな逆境でも、大漁にしてみせます！",
+      "description": "【秋刀魚漁】はぁはぁ……流石に今年は少し不漁って訳ね、でも関係ない！この飛龍が秋刀魚漁の指揮を執る\n限り、どんな逆境だろうが不漁だろうが、大漁にしてみせますっ！艦隊出漁！27尾獲得せよっ！フィナーレ！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "秋刀魚を27尾所持して受諾。達成時に秋刀魚は消費しない。所持条件はゲームの達成状態で確定。"
+    },
+    "1144": {
+      "name": "超秋刀魚祭り【局戦震電持ち専用】特別拡張任務",
+      "description": "「試製 震電(局地戦闘機)」(★+8以上)を用意。「飛龍改二/改三」を旗艦で、「零式艦戦52型」x4廃棄。\n「秋刀魚」20尾、「紫電改二」x2、新型航空兵装資材x2、開発資材x60、工廠資源x2をそれぞれ準備せよ！",
+      "period": 4,
+      "tasks": [],
+      "conditionsText": "飛龍改二以降を秘書艦に配置。試製 震電(局地戦闘機)★8以上・紫電改二2・秋刀魚20尾・新型航空兵装資材2・開発資材60・工廠資源2を準備し、零式艦戦52型を4個廃棄。装備・準備条件を含むためゲームの達成状態で確定。"
+    },
+    "962": {
+      "name": "【Xmas限定】Xmas健康偵察隊、抜錨です！",
+      "description": "「萩風」「陽炎」「親潮」「初風」「潮」「曙」「夕雲」「早波」「浜波」「瑞穂」「平安丸」「日枝丸」\n「迅鯨」「長鯨」「霰」「狭霧」4隻以上を含む艦隊で南西諸島沖、製油所地帯沿岸をXmas健康反復偵察！",
+      "period": 4,
+      "tasks": [
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 4,
+          "map": {
+            "area": 1,
+            "number": 2
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 4,
+          "map": {
+            "area": 1,
+            "number": 3
+          }
+        }
+      ],
+      "conditionsText": "萩風・陽炎・親潮・初風・潮・曙・夕雲・早波・浜波・瑞穂・平安丸・日枝丸・迅鯨・長鯨・霰・狭霧から4隻以上を編成。1-2、1-3のボスにそれぞれS勝利4回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 4,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 455,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 17,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 456,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 190,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 16,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 15,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 133,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 528,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 484,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 451,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1065,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 634,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 635,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 48,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 480,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 944,
+                  "remodel": "family"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "963": {
+      "name": "【Xmas限定】聖夜の巡洋戦隊、南西諸島へ！",
+      "description": "旗艦及び同僚艦に「鈴谷」「熊野」「衣笠」「那珂」「球磨」「酒匂」「矢矧改二/乙」「利根/筑摩改二」\n「Sheffield」「Atlanta」「Gotland」の艦隊で、バシー海峡、東部オリョール海、沖ノ島海域を反復制圧！",
+      "period": 4,
+      "tasks": [
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 2,
+            "number": 2
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 2,
+            "number": 3
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 2,
+            "number": 4
+          }
+        }
+      ],
+      "conditionsText": "鈴谷・熊野・衣笠・那珂・球磨・酒匂・矢矧改二以降・利根改二以降・筑摩改二以降・Sheffield・Atlanta・Gotlandから2隻以上（旗艦を含む）。2-2、2-3、2-4のボスにそれぞれS勝利2回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 2,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 124,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 125,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 123,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 56,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 99,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 140,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 663,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 188,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 189,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 514,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 597,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 574,
+                  "remodel": "family"
+                }
+              ]
+            }
+          },
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              1
+            ],
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 124,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 125,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 123,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 56,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 99,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 140,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 663,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 188,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 189,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 514,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 597,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 574,
+                  "remodel": "family"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "1054": {
+      "name": "改装駆逐艦「時津風改二」、前線展開せよ！",
+      "description": "旗艦に改装駆逐艦「時津風改二」、随伴二番艦に「天津風改二」または「雪風改二」を配備！同艦隊で\n南西諸島防衛線、沖ノ島沖、サブ島沖海域、サーモン海域、昭南本土航路に展開！敵艦隊を撃滅せよ！",
+      "period": 4,
+      "tasks": [
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 1,
+          "map": {
+            "area": 1,
+            "number": 4
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 1,
+          "map": {
+            "area": 2,
+            "number": 5
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 1,
+          "map": {
+            "area": 7,
+            "number": 4
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 1,
+          "map": {
+            "area": 5,
+            "number": 3
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 1,
+          "map": {
+            "area": 5,
+            "number": 4
+          }
+        }
+      ],
+      "conditionsText": "旗艦に時津風改二、2番艦に天津風改二または雪風改二（いずれも以降の改装を含む）。1-4、2-5、5-3、5-4、7-4のボスにそれぞれS勝利1回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              1
+            ],
+            "selector": {
+              "op": "ship",
+              "id": 980,
+              "remodel": "atLeast"
+            }
+          },
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              2
+            ],
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 951,
+                  "remodel": "atLeast"
+                },
+                {
+                  "op": "ship",
+                  "id": 656,
+                  "remodel": "atLeast"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "964": {
+      "name": "【拡張作戦】Xmas哨戒隊、警戒を厳に！",
+      "description": "旗艦及び同僚艦に「Norge」「Eidsvold」「Vautour」「平戸」「福江」「佐渡」「択捉」「朝雲」「山雲」\n「野埼」及び丁型海防艦を配備した哨戒隊で、鎮守府近海と南西諸島近海のXmas反復哨戒を実施せよ！",
+      "period": 4,
+      "tasks": [
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 3,
+          "map": {
+            "area": 1,
+            "number": 5
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 3,
+          "map": {
+            "area": 2,
+            "number": 1
+          }
+        }
+      ],
+      "conditionsText": "Norge・Eidsvold・Vautour・平戸・福江・佐渡・択捉・朝雲・山雲・野埼・丁型海防艦から2隻以上（旗艦を含む）。1-5、2-1のボスにそれぞれS勝利3回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 2,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 998,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 999,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1053,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 570,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 565,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 531,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 524,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 413,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 414,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 996,
+                  "remodel": "family"
+                },
+                {
+                  "op": "class",
+                  "values": [
+                    104
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              1
+            ],
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 998,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 999,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 1053,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 570,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 565,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 531,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 524,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 413,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 414,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 996,
+                  "remodel": "family"
+                },
+                {
+                  "op": "class",
+                  "values": [
+                    104
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "965": {
+      "name": "【拡張作戦】Xmas機動部隊、縦横無尽！",
+      "description": "「Béarn」「Ranger」「Langley」「翔鶴」「瑞鶴」「Commandant Teste」「Johnston」を旗艦含む\n3隻以上を配備した艦隊で、沖ノ島沖、北方AL海域、カレー洋リランカ島沖に展開！敵戦力を反復制圧せよ！",
+      "period": 4,
+      "tasks": [
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 2,
+            "number": 5
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 3,
+            "number": 5
+          }
+        },
+        {
+          "kind": "bossBattle",
+          "rank": "S",
+          "target": 2,
+          "map": {
+            "area": 4,
+            "number": 5
+          }
+        }
+      ],
+      "conditionsText": "Béarn・Ranger・Langley・翔鶴・瑞鶴・Commandant Teste・Johnstonから3隻以上（旗艦を含む）。2-5、3-5、4-5のボスにそれぞれS勝利2回。",
+      "formation": {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "count",
+            "min": 3,
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 1055,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 931,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 925,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 110,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 111,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 491,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 562,
+                  "remodel": "family"
+                }
+              ]
+            }
+          },
+          {
+            "op": "count",
+            "min": 1,
+            "positions": [
+              1
+            ],
+            "selector": {
+              "op": "any",
+              "conditions": [
+                {
+                  "op": "ship",
+                  "id": 1055,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 931,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 925,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 110,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 111,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 491,
+                  "remodel": "family"
+                },
+                {
+                  "op": "ship",
+                  "id": 562,
+                  "remodel": "family"
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   },
   "fallbacks": {
